@@ -1,0 +1,16 @@
+[project]
+name = "family-ledger"
+version = "0.3.0"
+requires-python = ">=3.14,<3.15"
+dependencies = ["pyside6-essentials>=6.10,<7", "openpyxl>=3.1.5,<4", "defusedxml>=0.7"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-qt>=4.4", "pyinstaller>=6.17", "ruff>=0.12"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+qt_api = "pyside6"
+
+[tool.ruff]
+line-length = 108
